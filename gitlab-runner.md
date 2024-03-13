@@ -7,7 +7,9 @@ kubernetes : k3s (msa배포)
 gitlab-ce 에 gitlab-runner 연동  
 
 * spring boot app를 gitlab에 push  
-* gitlab-runner로 docker image 빌드  
+* gitlab-runner로 docker image 빌드 
+* ** pom.xml 에서 버전 얻기  
+* ** image 이름에 버전 붙이기  
 * private repository에 push  
 * deployment.yaml 자동 업데이트  
 * argocd이 자동으로 deployment.yaml 감지하여 k3s에 pod 배포  
