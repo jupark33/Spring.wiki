@@ -7,6 +7,7 @@ kubernetes : k3s (msa배포)
 gitlab-ce 에 gitlab-runner 연동  
 
 * spring boot app를 gitlab에 push  
+* ** gradle 빌드 통해 app.jar 생성  
 * gitlab-runner로 docker image 빌드 
 * ** pom.xml 에서 버전 얻기  
 * ** image 이름에 버전 붙이기  
