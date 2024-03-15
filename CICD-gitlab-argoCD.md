@@ -1,1 +1,1 @@
-[CICD](https://raw.githubusercontent.com/jupark33/Spring/master/k8s/SpringBoot%20cicd.png)
+![](https://raw.githubusercontent.com/jupark33/Spring/master/k8s/SpringBoot%20cicd.png)
