@@ -15,12 +15,12 @@ registry:latest
 ```
 
 * http ( .docker/daemon.json )  
-```console
+```json
 {  
-	"builder": { "gc": { "defaultKeepStorage": "20GB", "enabled": true } },  
-	"experimental": false,  
-	"features": { "buildkit": true }  
-	"insecure-registries": ["host.docker.internal:5050"]  
+  "builder": { "gc": { "defaultKeepStorage": "20GB", "enabled": true } },  
+  "experimental": false,  
+  "features": { "buildkit": true }  
+  "insecure-registries": ["host.docker.internal:5050"]  
 }  
 ```
   
