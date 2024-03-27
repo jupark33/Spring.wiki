@@ -12,3 +12,8 @@ kubectl delete -n argocd -f https://raw.githubusercontent.com/argoproj/argo-cd/s
 ```terminal
 kubectl describe pod argocd-server-b8bd4f4b5-hq6dn -n argocd
 ```
+
+* POD 내부 Shell
+```terminal
+kubectl exec -it argocd-server-56f7986dff-znzwc -n argocd -- bash
+```
