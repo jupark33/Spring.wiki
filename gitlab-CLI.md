@@ -40,3 +40,14 @@ sudo gitlab-ctl reconfigure
 sudo gitlab-ctl restart 
 sudo gitlab-ctl status 
 ```
+
+* gitlab-runner
+```console
+chmod -R 755 builds/	 
+apt-get install openjdk-17-jdk 
+ 
+# ~/.bashrc 파일에 설정 추가
+# JAVA_HOME settings
+export JAVA_HOME=$(dirname $(dirname $(readlink -f $(which java))))
+export PATH=$PATH:$JAVA_HOME/bin
+```
