@@ -51,3 +51,20 @@ apt-get install openjdk-17-jdk
 export JAVA_HOME=$(dirname $(dirname $(readlink -f $(which java))))
 export PATH=$PATH:$JAVA_HOME/bin
 ```
+
+* docker private registry
+```console
+docker run -d --name registry --restart=always \
+-p 5050:5000 \
+-v D:/various_home/registry:/var/lib/registry \
+--network cicd  \
+registry:latest
+
+curl -X GET http://host.docker.internal:5050/v2/_catalog
+```
+
+* gitlab-ci
+```yaml
+    - docker build -t localhost:5050/echo:$CI_PIPELINE_ID .
+    - docker push localhost:5050/echo:$CI_PIPELINE_ID
+```
