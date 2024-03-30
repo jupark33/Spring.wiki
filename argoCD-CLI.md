@@ -1,0 +1,22 @@
+* argoCD install
+```console
+kubectl create namespace argocd
+kubectl apply -n argocd -f https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml
+
+kubectl get po -n argocd
+
+// 외부 노출 NodePort
+kubectl patch svc argocd-server -n argocd -p '{"spec": {"type": "NodePort"}}' 	
+// 파드 내부 진입 
+kubectl exec -it argocd-server-56f7986dff-znzwc -n argocd -- bash
+```
+
+* admin pwd
+```console
+kubectl get secret argocd-initial-admin-secret -n argocd -o jsonpath="{.data.password}" ;echo
+```
+
+* argoCD 웹 접속 주소 
+```console
+kubectl describe svc argocd-server -n argocd
+```
