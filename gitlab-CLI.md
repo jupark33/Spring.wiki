@@ -45,6 +45,12 @@ sudo gitlab-ctl reconfigure
 sudo gitlab-ctl restart 
 sudo gitlab-ctl status 
 ```
+* gitlab-runner 설치
+```console
+gitlab-runner.exe install
+gitlab-runner.exe register
+gitlab-runner.exe start
+```
 
 * gitlab-runner
 ```console
