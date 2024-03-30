@@ -1,3 +1,8 @@
+* 컨테이너 설명  
+```console
+docker describe gitlab
+```
+
 * 컨테이너 중지
 ```console
 docker stop dkfhelkf
