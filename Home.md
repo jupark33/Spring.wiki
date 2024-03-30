@@ -1,5 +1,12 @@
 Welcome to the Spring wiki!
 
+* Architecture  
+[SpringBoot CICD](https://github.com/jupark33/Spring/wiki/k3s-SpringBoot-application-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
+[Redis DB Caching](https://github.com/jupark33/Spring/wiki/redis-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-DB-Caching-%EA%B2%80%ED%86%A0)
+
+* 개발환경  
+[개발환경](https://github.com/jupark33/Spring/wiki/SpringBoot-App)
+
 * docker  
 [Docker-K8S-CLI](https://github.com/jupark33/Spring/wiki/Docker-K8S-CLI)  
 [Docker-Private-Registry](https://github.com/jupark33/Spring/wiki/Docker-Private-Registry)  
@@ -16,3 +23,5 @@ Welcome to the Spring wiki!
 [aroCD CLI](https://github.com/jupark33/Spring/wiki/argoCD-CLI)  
 [Helm Chart CD](https://github.com/jupark33/Spring/wiki/Helm-Chart%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-CD)  
 
+* Kafka  
+[Partition 수량 결정](https://github.com/jupark33/Spring/wiki/Kafka-Partition-%EC%88%98%EB%9F%89-%EA%B2%B0%EC%A0%95)
