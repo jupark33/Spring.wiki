@@ -24,6 +24,11 @@ gitlab/gitlab-ce:16.2.9-ce.0
 ```console
 docker exec -it 3ec5012a0d16 /bin/sh
 gitlab-rails console -e production
+
+user = User.where(id: 1).first
+user.password='abd31212!@'
+user.password_confirmation='abd31212!@'
+user.save!
 ```
 
 * gitlab KAS 활성화
