@@ -11,6 +11,16 @@ kubectl patch svc argocd-server -n argocd -p '{"spec": {"type": "NodePort"}}'
 kubectl exec -it argocd-server-56f7986dff-znzwc -n argocd -- bash
 ```
 
+* argoCD install
+```console
+kubectl apply -n argocd -f https://raw.githubusercontent.com/argoproj/argo-cd/v2.9.9/manifests/install.yaml
+```
+
+* argoCD Uninstall
+```console
+kubectl delete -n argocd -f https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml
+```
+
 * admin pwd
 ```console
 kubectl get secret argocd-initial-admin-secret -n argocd -o jsonpath="{.data.password}" ;echo
