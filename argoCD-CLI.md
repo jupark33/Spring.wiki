@@ -26,6 +26,11 @@ kubectl delete -n argocd -f https://raw.githubusercontent.com/argoproj/argo-cd/s
 kubectl get secret argocd-initial-admin-secret -n argocd -o jsonpath="{.data.password}" ;echo
 ```
 
+* argocd pod 상태  
+```console
+kubectl get pods -n argocd
+```
+
 * argoCD 웹 접속 주소 
 ```console
 kubectl describe svc argocd-server -n argocd
