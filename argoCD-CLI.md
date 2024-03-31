@@ -36,8 +36,12 @@ kubectl get pods -n argocd
 kubectl describe svc argocd-server -n argocd
 ```
 
-* create application
+* create namespace
 ```console
 kubectl create namespace echo
+```
+
+* create application
+```console
 argocd app create echo --repo http://host.docker.internal:9080/gitops/echo.git --path echo --dest-server https://kubernetes.default.svc --dest-namespace echo
 ```
