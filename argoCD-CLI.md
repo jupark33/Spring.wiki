@@ -9,6 +9,8 @@ kubectl get po -n argocd
 kubectl patch svc argocd-server -n argocd -p '{"spec": {"type": "NodePort"}}' 	
 // 파드 내부 진입 
 kubectl exec -it argocd-server-56f7986dff-znzwc -n argocd -- bash
+// argocd 로그인
+argocd login ip:port
 ```
 
 * argoCD install
