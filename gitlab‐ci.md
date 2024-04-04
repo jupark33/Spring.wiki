@@ -1,0 +1,55 @@
+* docker hub 가입  
+* docker hub access token 생성  
+* gitlab web > project > settings > cicd > variables  
+ Add variables : DOCKER_USER  
+ Add variables : DOCKER_ACCESS_TOKEN
+
+* gitlab-ci.yaml 작성  
+```yaml
+stages:
+ - build
+ - test
+ - docker_build
+ - deploy
+
+build-job:
+ stage: build
+ script:
+ - echo "Build"
+ - pwd
+ - whoami
+ - ./gradlew bootJar
+ - cp build/libs/*.jar D:/build_home/opt
+ - echo "Compile completed."
+
+docker_build_job:
+ image: docker:latest
+ stage: docker_build
+ script:
+ - mkdir target
+ - cp D:/build_home/opt/*.jar target/echo.jar
+ - docker login -u $DOCKER_USER -p $DOCKER_ACCESS_TOKEN
+ - docker build -t $DOCKER_USER/echo:$CI_PIPELINE_ID .
+ - docker push $DOCEKR_USER/echo:$CI_PIPELINE_ID
+
+unit-test-job:
+ stage: test
+ script:
+ - echo "Running Test"
+ - sleep 1
+ - echo "Code coverage"
+
+lint-test-job:
+ stage: test
+ script:
+ - echo "Linting code"
+ - sleep 1
+ - echo "No lint"
+
+deploy-job:
+ stage: deploy
+ environment: production
+ script:
+ - echo "Deploying"
+ - echo "Application"
+```
