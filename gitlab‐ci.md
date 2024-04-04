@@ -53,3 +53,16 @@ deploy-job:
  - echo "Deploying"
  - echo "Application"
 ```
+  
+* deployment.yaml의 이미지 태그 최신화  
+```yaml
+...
+ spec:
+  containers:
+  - name: echo
+    image: DOCKER_USER/echo:IMAGE_TAG
+    imagePullPolicy: Always
+    ports:
+    - containerPort: 8080
+...
+```
