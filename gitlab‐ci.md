@@ -66,3 +66,11 @@ deploy-job:
     - containerPort: 8080
 ...
 ```
+
+* sed 이용 ( 다음 단계는 Helm Chart를 이용해서 효율화 )
+```console
+# CLI 실습
+sed -i "s/IMAGE_TAG/new_tag/g" deployment.yaml
+# gitlab-ci
+sed -i "s/IMAGE_TAG/$CI_PIPELINE_ID/g" deployment.yaml
+```
