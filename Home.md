@@ -27,6 +27,7 @@ Welcome to the Spring wiki!
 [Helm Chart CD](https://github.com/jupark33/Spring/wiki/Helm-Chart%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-CD)  
 
 * github actions  
+[SpringBoot-github-actions-example](https://github.com/jupark33/Spring/wiki/SpringBoot-github-actions-example)  
   
 * EFK  
 
