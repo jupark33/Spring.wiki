@@ -60,6 +60,7 @@ argocd app sync sample-app
 kubectl get service -n default
 kubectl port-forward svc/guestbook-ui 9090:80
 ```
+![sample app 접속 화면](https://raw.githubusercontent.com/jupark33/Spring/master/k8s/3.guestbook%EC%A0%91%EC%86%8D.jpg)  
 
 * create application
 ```console
