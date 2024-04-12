@@ -38,6 +38,12 @@ kubectl get pods -n argocd
 kubectl describe svc argocd-server -n argocd
 ```
 
+* argoCD 서버 컨테이너 내부 진입, argocd 로그인  
+```console
+kubectl exec -it argocd-server-difjkleknofw-kjfdd -n argocd -- bash
+argocd login x.x.x.x:8080
+```
+
 * create namespace
 ```console
 kubectl create namespace echo
