@@ -49,6 +49,18 @@ argocd login x.x.x.x:8080
 kubectl create namespace echo
 ```
 
+* sample app 배포, (argoCD 서버 컨테이너 내부 진입, argocd 로그인 후)
+```console
+argocd app create sample-app --repo https://github.com/argoproj/argocd-example-apps.git --path guestbook --dest-server https://kubernetes.default.svc --dest-namespace default
+argocd app sync sample-app
+```
+
+* sample app 접속
+```console
+kubectl get service -n default
+kubectl port-forward svc/guestbook-ui 9090:80
+```
+
 * create application
 ```console
 argocd app create echo --repo http://host.docker.internal:9080/gitops/echo.git --path echo --dest-server https://kubernetes.default.svc --dest-namespace echo
