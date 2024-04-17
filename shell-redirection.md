@@ -1,8 +1,9 @@
+* 0 1 2 순서대로 stdin stdout stderr File Description을 의미  
 0 /dev/tty0  
 1 /dev/tty0  
 2 /dev/tty0  
 
-* >& stdout과 stderr  
+* “>&” stdout과 stderr  
 $ command 1> file 2>&1  
 명령어 실행 결과 stdout을 file에 저장  
 stderr은 fd1의 연결을 복사  
