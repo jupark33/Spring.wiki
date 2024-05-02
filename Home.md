@@ -33,7 +33,10 @@ Welcome to the Spring wiki!
 
 * Kafka  
 [Partition 수량 결정](https://github.com/jupark33/Spring/wiki/Kafka-Partition-%EC%88%98%EB%9F%89-%EA%B2%B0%EC%A0%95)
-
+  
+* Kustomization  
+[Kustomization Spring Boot 샘플](https://github.com/jupark33/Spring/wiki/kustomization-spring-boot)  
+  
 * Shell CLI  
 [CLI](https://github.com/jupark33/Spring/wiki/Shell-CLI)  
 [Shell Redirection](https://github.com/jupark33/Spring/wiki/shell-redirection)  
