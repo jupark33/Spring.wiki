@@ -32,7 +32,8 @@ Welcome to the Spring wiki!
 * EFK  
 
 * Kafka  
-[Partition 수량 결정](https://github.com/jupark33/Spring/wiki/Kafka-Partition-%EC%88%98%EB%9F%89-%EA%B2%B0%EC%A0%95)
+[Partition 수량 결정](https://github.com/jupark33/Spring/wiki/Kafka-Partition-%EC%88%98%EB%9F%89-%EA%B2%B0%EC%A0%95)  
+[Kafka Parallel Consumer 동적 Concurrency 변경](https://github.com/jupark33/Spring/wiki/Kafka-Parallel-Consumer-%EB%8F%99%EC%A0%81-Concurrency-%EB%B3%80%EA%B2%BD)  
   
 * Kustomize  
 [Kustomize Spring Boot 샘플](https://github.com/jupark33/Spring/wiki/kustomization-spring-boot)  
