@@ -30,6 +30,7 @@ Welcome to the Spring wiki!
 [SpringBoot-github-actions-example](https://github.com/jupark33/Spring/wiki/SpringBoot-github-actions-example)  
   
 * EFK  
+[ElasticSearch 설치](https://github.com/jupark33/Spring/wiki/ElasticSearch-docker-%EC%84%A4%EC%B9%98)
 
 * Kafka  
 [Partition 수량 결정](https://github.com/jupark33/Spring/wiki/Kafka-Partition-%EC%88%98%EB%9F%89-%EA%B2%B0%EC%A0%95)  
