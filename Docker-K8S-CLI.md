@@ -37,3 +37,8 @@ kubectl exec -it argocd-server-56f7986dff-znzwc -n argocd -- bash
 ```console
 docker logs -f --tail 30 [cotainer명]
 ```
+
+* 특정 네트워크에 소속된 컨테이너 확인
+```console
+docker network inspect cp_default
+```
