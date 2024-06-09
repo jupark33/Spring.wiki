@@ -33,8 +33,8 @@ Welcome to the Spring wiki!
 [ElasticSearch 설치](https://github.com/jupark33/Spring/wiki/ElasticSearch-docker-%EC%84%A4%EC%B9%98)
 
 * Kafka  
-[Kafka CLI](https://github.com/jupark33/Spring/wiki/Kafka-CLI)
-[Connect설치](https://github.com/jupark33/Spring/wiki/Kafka-Connect-%EC%84%A4%EC%B9%98-(docker%E2%80%90compose))
+[Kafka CLI](https://github.com/jupark33/Spring/wiki/Kafka-CLI)  
+[Connect설치](https://github.com/jupark33/Spring/wiki/Kafka-Connect-%EC%84%A4%EC%B9%98-(docker%E2%80%90compose))  
 [Partition 수량 결정](https://github.com/jupark33/Spring/wiki/Kafka-Partition-%EC%88%98%EB%9F%89-%EA%B2%B0%EC%A0%95)  
 [Kafka Parallel Consumer 동적 Concurrency 변경](https://github.com/jupark33/Spring/wiki/Kafka-Parallel-Consumer-%EB%8F%99%EC%A0%81-Concurrency-%EB%B3%80%EA%B2%BD)  
   
