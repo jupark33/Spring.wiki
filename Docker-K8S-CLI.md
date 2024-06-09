@@ -32,3 +32,8 @@ kubectl describe pod argocd-server-b8bd4f4b5-hq6dn -n argocd
 ```console
 kubectl exec -it argocd-server-56f7986dff-znzwc -n argocd -- bash
 ```
+  
+* docker 컨테이너 로그  
+```console
+docker logs -f --tail 30 [cotainer명]
+```
