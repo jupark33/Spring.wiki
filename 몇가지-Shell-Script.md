@@ -43,3 +43,41 @@ for (( i=0; i<${#ARR_CG[@]}; i++ )); do
   echo "$cmd"
 done
 ```  
+  
+* Active Queue 목록  
+```console
+//////// rmq consumer 목록 조회 하여, 사용중인 큐 목록
+
+#!/bin/sh
+
+echo "Get RMQ Active Consumer List"
+
+# topic 이름을 중복 없이 저장하는 배열
+arr_topic=()
+
+function isExistTopic() {
+  #echo "argv: $1"
+
+  for topic in ${arr_topic[@]}; do
+    if [ "${topic}" == "$1" ]; then
+      # 이미 존재하는 topic 이름
+      #echo "alreay exist, ${topic}"
+      return;
+    fi
+  done
+
+  echo $1
+  len_arr_topic=${#arr_topic[*]}
+  #echo "len_arr_topic = ${len_arr_topic}"
+  arr_topic[len_arr_topic]=$1
+}
+
+while read line; do
+ #echo $line
+ array=($line)
+ #echo ${array[0]}
+ isExistTopic ${array[0]}
+
+done < rmq_consumers.txt
+echo "len : ${#arr_topic[*]}"
+```
