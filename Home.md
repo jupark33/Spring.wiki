@@ -44,6 +44,7 @@ Welcome to the Spring wiki!
 * Shell CLI  
 [CLI](https://github.com/jupark33/Spring/wiki/Shell-CLI)  
 [Shell Redirection](https://github.com/jupark33/Spring/wiki/shell-redirection)  
+[몇가지 Shell Script](https://github.com/jupark33/Spring/wiki/%EB%AA%87%EA%B0%80%EC%A7%80-Shell-Script)  
 
 * podman  
 [podman desktop](https://github.com/jupark33/Spring/wiki/podman-desktop)
