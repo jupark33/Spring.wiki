@@ -50,3 +50,7 @@ Welcome to the Spring wiki!
 
 * podman  
 [podman desktop](https://github.com/jupark33/Spring/wiki/podman-desktop)
+  
+* Proxmox
+[k3s](https://github.com/jupark33/Spring/wiki/Proxmox)  
+  
