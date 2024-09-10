@@ -52,5 +52,6 @@ Welcome to the Spring wiki!
 [podman desktop](https://github.com/jupark33/Spring/wiki/podman-desktop)
   
 * Proxmox  
+[Proxmox Install](https://github.com/jupark33/Spring/wiki/Proxmox-Install)
 [k3s](https://github.com/jupark33/Spring/wiki/Proxmox)  
   
