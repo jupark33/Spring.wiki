@@ -29,3 +29,6 @@ docker build -t myapp .
 ```console
 docker run -d -p 8080:8080 --name myapp-c myapp
 ```
+  
+* 접속 성공  
+![접속성공](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/k8s/01.docker_vuejs_%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%EC%8B%A4%ED%96%89%EC%84%B1%EA%B3%B5.PNG)
