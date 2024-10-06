@@ -6,6 +6,10 @@ git init
 ```console
 git remote add origin http://192.168.0.14/first/myvue.git
 ```  
+* git access token
+```console
+git remote add origin http://gdhong[accessToken]@192.168.0.14/first/myvue.git
+```  
 * git add
 ```console
 git add .
