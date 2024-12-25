@@ -4,6 +4,7 @@ Welcome to the Spring wiki!
 [SpringBoot CICD](https://github.com/jupark33/Spring/wiki/k3s-SpringBoot-application-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)  
 [Redis DB Caching](https://github.com/jupark33/Spring/wiki/redis-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-DB-Caching-%EA%B2%80%ED%86%A0)  
 [SpringBoot github actions](https://github.com/jupark33/Spring/wiki/SpringBoot-github-actions)  
+[tyk api gateway](https://github.com/jupark33/Spring/wiki/tyk-api-gateway-example)  
 
 * 개발환경  
 [개발환경](https://github.com/jupark33/Spring/wiki/SpringBoot-App)  
