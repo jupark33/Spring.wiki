@@ -35,7 +35,7 @@ Welcome to the Spring wiki!
   
 * EFK  
 [ElasticSearch 설치](https://github.com/jupark33/Spring/wiki/ElasticSearch-docker-%EC%84%A4%EC%B9%98)  
-[ElasticSearch Helm](https://github.com/jupark33/Spring/wiki/elasticsearch-helm)
+[ElasticSearch K8S](https://github.com/jupark33/Spring/wiki/elasticsearch-k8s)
   
 * Kafka  
 [Kafka CLI](https://github.com/jupark33/Spring/wiki/Kafka-CLI)  
