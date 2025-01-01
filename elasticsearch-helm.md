@@ -1,1 +1,0 @@
-https://expertbeacon.com/deploying-elasticsearch-on-kubernetes-with-helm-the-complete-guide/
