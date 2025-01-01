@@ -34,8 +34,9 @@ Welcome to the Spring wiki!
 [SpringBoot-github-actions-example](https://github.com/jupark33/Spring/wiki/SpringBoot-github-actions-example)  
   
 * EFK  
-[ElasticSearch 설치](https://github.com/jupark33/Spring/wiki/ElasticSearch-docker-%EC%84%A4%EC%B9%98)
-
+[ElasticSearch 설치](https://github.com/jupark33/Spring/wiki/ElasticSearch-docker-%EC%84%A4%EC%B9%98)  
+[ElasticSearch Helm](https://github.com/jupark33/Spring/wiki/elasticsearch-helm)
+  
 * Kafka  
 [Kafka CLI](https://github.com/jupark33/Spring/wiki/Kafka-CLI)  
 [Connect설치](https://github.com/jupark33/Spring/wiki/Kafka-Connect-%EC%84%A4%EC%B9%98-(docker%E2%80%90compose))  
