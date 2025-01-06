@@ -122,3 +122,8 @@ spec:
     targetPort: 5601
 
 ```
+  
+```console
+kubectl apply -f es-7.1.1.yaml --namespace=elastic
+kubectl apply -f kibana.yaml --namespace=elastic
+```
