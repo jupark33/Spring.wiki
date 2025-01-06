@@ -7,4 +7,32 @@ https://expertbeacon.com/deploying-elasticsearch-on-kubernetes-with-helm-the-com
   
 https://www.elastic.co/guide/en/cloud-on-k8s/current/k8s-deploy-elasticsearch.html  
   
-![es k8s](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/k8s/es_k8s.JPG)
+![es k8s](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/k8s/es_k8s.JPG)  
+  
+```yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata: 
+  name: esTest 
+spec: 
+  replicas: 1 
+  selector: 
+    matchLabels: 
+      app: esTest 
+  template: 
+    metadata: 
+      labels: 
+        app: esTest 
+    spec: 
+      containers: 
+      - name: esTest 
+        image: elasticsearch:7.1.1 
+        ports:
+        - containerPort: 9200
+          protocol: TCP
+        - containerPort: 9300
+          protocol: TCP
+        env: 
+        - name: discovery.type 
+          value: "single-node"
+```
