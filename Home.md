@@ -60,7 +60,7 @@ Welcome to the Spring wiki!
   
 * Vuejs  
 [Vuejs](https://github.com/jupark33/Spring/wiki/Vuejs-%EC%83%9D%EC%84%B1-%EB%B0%8F-%EC%8B%A4%ED%96%89)  
-
-* Slack Bot
-[Slack Bot]()
+  
+* Slack Bot  
+[Slack Bot](https://github.com/jupark33/Spring/wiki/Slack-Bot)
   
