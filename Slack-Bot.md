@@ -5,7 +5,7 @@
 5. Slack Workspace에 앱 설치  
 6. 파이선 봇 코드  
 
-‘python
+‘’‘python
 from flask import Flask, request, jsonify
 
 app = Flask(__name__)
