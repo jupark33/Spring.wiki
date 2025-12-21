@@ -1,0 +1,30 @@
+* spring boot 소스코드  
+[spring boot 프로젝트 소스](https://github.com/jupark33/react_backend.git)
+
+* vscode에서 spring boot 프로젝트 생성  
+vscode 에서 springboot 개발 환경 https://chick-it.tistory.com/41  
+springboot sqlite https://yjh5369.tistory.com/entry/spring-boot-jpa%EC%97%90%EC%84%9C-SQLite-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95  
+springboot java 버전 호환성 https://minisiri.tistory.com/113  
+java 17  
+
+* SPRING BOOT 3.5.9 mybatis 로 sqlite 연동 https://copilot.microsoft.com/shares/ZwiSj4gEJ5U8i2u15sjJU  
+
+* 로그인 검증 https://copilot.microsoft.com/shares/8Fj8WiMhz9yTBBgb6Eqjp  
+
+* sqlite 설치 - https://www.sqlite.org/download.html ,  sqlite-tools-win-x64-3510100.zip  
+
+* spring 프로젝트 경로 F:\projects\react\demo  
+```console
+F:\projects\react\begin-react>sqlite3 --version
+3.23.1 2018-04-10 17:39:29 4bb2294022060e61de7da5c227a69ccd846ba330e31626ebcd59a94efd14alt2
+설치성공 
+
+ F:\projects\react\demo>sqlite3
+ SQLite version 3.23.1 2018-04-10 17:39:29
+ Enter ".help" for usage hints.
+ Connected to a transient in-memory database.
+ Use ".open FILENAME" to reopen on a persistent database.
+ sqlite> .open sample.db
+
+ 위의 ".open sample.db" 입력하고 엔터키 누르면 프로젝트 루트에 "sample.db" 파일이 생성됨 
+```
