@@ -7,6 +7,12 @@ springboot sqlite https://yjh5369.tistory.com/entry/spring-boot-jpa%EC%97%90%EC%
 springboot java 버전 호환성 https://minisiri.tistory.com/113  
 java 17  
 
+* vscode에서 spring boot 개발환경 성공  
+![alt](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/react/31_vscode_springboot_%EC%8B%A4%ED%96%89%EC%84%B1%EA%B3%B5.JPG)
+
+* spring boot /hello URL 추가 성공  
+![alt](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/react/32_springboot_hello%EC%B6%94%EA%B0%80%EC%84%B1%EA%B3%B5.JPG)
+
 * SPRING BOOT 3.5.9 mybatis 로 sqlite 연동 https://copilot.microsoft.com/shares/ZwiSj4gEJ5U8i2u15sjJU  
 
 * 로그인 검증 https://copilot.microsoft.com/shares/8Fj8WiMhz9yTBBgb6Eqjp  
