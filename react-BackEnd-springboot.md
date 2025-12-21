@@ -13,6 +13,15 @@ java 17
 * spring boot /hello URL 추가 성공  
 ![alt](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/react/32_springboot_hello%EC%B6%94%EA%B0%80%EC%84%B1%EA%B3%B5.JPG)
 
+* vscode 에서 REST API 호출을 위한 extention 설치  
+![alt](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/react/33_rest_client_extension%EC%84%A4%EC%B9%98.JPG)
+
+* spring boot 로그인 POST 호출을 위한 신규 파일 생성 rest_call.http  
+![alt](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/react/34_post%ED%98%B8%EC%B6%9C%EC%9D%84%EC%9C%84%ED%95%9C_%EA%B2%BD%EB%A1%9C%EC%99%80%ED%8C%8C%EB%9D%BC%EB%AF%B8%ED%84%B0.JPG)
+
+* /login REST API 코드 추가 ( https://github.com/jupark33/react_backend.git )
+![alt](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/react/35_login%EC%B2%98%EB%A6%AC%EB%A5%BC_%EC%9C%84%ED%95%9C%EC%BD%94%EB%93%9C_%EC%9E%91%EC%84%B1.JPG)
+
 * SPRING BOOT 3.5.9 mybatis 로 sqlite 연동 https://copilot.microsoft.com/shares/ZwiSj4gEJ5U8i2u15sjJU  
 
 * 로그인 검증 https://copilot.microsoft.com/shares/8Fj8WiMhz9yTBBgb6Eqjp  
