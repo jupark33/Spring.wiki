@@ -22,6 +22,9 @@ java 17
 * /login REST API 코드 추가 ( https://github.com/jupark33/react_backend.git )
 ![alt](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/react/35_login%EC%B2%98%EB%A6%AC%EB%A5%BC_%EC%9C%84%ED%95%9C%EC%BD%94%EB%93%9C_%EC%9E%91%EC%84%B1.JPG)
 
+* 로그인 REST API 호출 성공
+![alt](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/react/36_%EB%A1%9C%EA%B7%B8%EC%9D%B8post%ED%98%B8%EC%B6%9C_%EC%84%B1%EA%B3%B5.JPG)
+
 * SPRING BOOT 3.5.9 mybatis 로 sqlite 연동 https://copilot.microsoft.com/shares/ZwiSj4gEJ5U8i2u15sjJU  
 
 * 로그인 검증 https://copilot.microsoft.com/shares/8Fj8WiMhz9yTBBgb6Eqjp  
@@ -43,3 +46,11 @@ F:\projects\react\begin-react>sqlite3 --version
 
  위의 ".open sample.db" 입력하고 엔터키 누르면 프로젝트 루트에 "sample.db" 파일이 생성됨 
 ```
+![alt](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/react/37_sqlite3_db%ED%8C%8C%EC%9D%BC%EC%83%9D%EC%84%B1.JPG)
+
+* spring boot에서 sqlite 연동위한 코드 추가  
+* 하기 캡처에서 "Hikari Connection Pool"을 통해서 SQLITE에 정상 연결된 모습을 볼 수 있음  
+![alt](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/react/38_application_properties%EC%88%98%EC%A0%95%ED%9B%84_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%A2%85%EB%A3%8C_%EA%B8%B0%EB%8F%99.JPG)
+
+* /register REST API 호출 성공후, SQLITE DB의 테이블을 조회하여, 정상 INSERT 되었는지 확인  
+![alt](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/react/39_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EA%B0%80_%EC%8B%9C%EC%9E%91%EB%90%98%EB%A9%B4%EC%84%9C_sqlite%EC%97%B0%EB%8F%99%EB%B0%8F_%ED%85%8C%EC%9D%B4%EB%B8%94%EC%83%9D%EC%84%B1%EC%84%B1%EA%B3%B5.JPG)
