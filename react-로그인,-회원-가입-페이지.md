@@ -6,7 +6,7 @@ https://copilot.microsoft.com/shares/DceZNU22AZoCW5EbWygfL
 https://e-dl.tistory.com/53  
 
 * 소스코드  
-https://github.com/[jupark33/reactfirst](https://github.com/jupark33/reactfirst)  
+[소스코드](https://github.com/jupark33/reactfirst)
 
 * 로그인 화면  
 ![alt](https://raw.githubusercontent.com/jupark33/Spring/f1be6e4ffb6a88f0024737643576a171c012d15c/react/21.%EB%A1%9C%EA%B7%B8%EC%9D%B8%ED%99%94%EB%A9%B4.JPG)
