@@ -54,3 +54,28 @@ F:\projects\react\begin-react>sqlite3 --version
 
 * /register REST API 호출 성공후, SQLITE DB의 테이블을 조회하여, 정상 INSERT 되었는지 확인  
 ![alt](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/react/39_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EA%B0%80_%EC%8B%9C%EC%9E%91%EB%90%98%EB%A9%B4%EC%84%9C_sqlite%EC%97%B0%EB%8F%99%EB%B0%8F_%ED%85%8C%EC%9D%B4%EB%B8%94%EC%83%9D%EC%84%B1%EC%84%B1%EA%B3%B5.JPG)
+![alt](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/react/45_%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_REST%ED%98%B8%EC%B6%9C_%EC%84%B1%EA%B3%B5_db_%EC%A1%B0%ED%9A%8C%EC%84%B1%EA%B3%B5.JPG)
+
+* react에서 백엔드 spring boot 호출을 위한 axios 라이브러리 설치
+![alt](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/react/45_%EB%A6%AC%EC%95%A1%ED%8A%B8%EC%97%90%EC%84%9C_%EB%B0%B1%EC%97%94%EB%93%9C%ED%98%B8%EC%B6%9C%EC%9C%84%ED%95%9C_%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC%EC%84%A4%EC%B9%98.JPG)
+
+* 비밀번호 복잡도 조건에 맞는 회원등록 후 로그인 시도
+![alt](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/react/47_%EB%B9%84%EB%B2%88%EB%B3%B5%EC%9E%A1%EB%8F%84%EB%A7%9E%EB%8A%94%ED%9A%8C%EC%9B%90%EC%83%9D%EC%84%B1%ED%9B%84_%EB%A1%9C%EA%B7%B8%EC%9D%B8%EC%86%93.JPG)
+
+* react에서 백엔드 spring boot 호출을 위한 proxy 라이브러리 설치
+```console
+npm install http-proxy-middleware --save
+```
+![alt](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/react/48_react%EC%99%80springboot_%EC%97%B0%EB%8F%99%EC%9C%84%ED%95%9C_proxy%EC%84%A4%EC%A0%95.JPG)
+
+* 로그인 시도하면 CORS 오류 발생
+![alt](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/react/49_cors_%EC%98%A4%EB%A5%98%EC%9E%84.JPG)
+
+* react 의 소스 추가/수정  
+https://github.com/jupark33/reactfirst.git
+
+* spring boot의 cors 허용 ( WebConfig.java )  
+전체 소스 코드 확인 후 적용 https://github.com/jupark33/react_backend.git  
+
+* CORS 해결 됨. 로그인 성공.
+![alt](https://raw.githubusercontent.com/jupark33/Spring/refs/heads/master/react/50_CORS%ED%95%B4%EA%B2%B0%EB%90%A8_%EB%A1%9C%EA%B7%B8%EC%9D%B8%EC%84%B1%EA%B3%B5.JPG)
