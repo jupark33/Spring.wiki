@@ -7,8 +7,7 @@
 * https://copilot.microsoft.com/shares/5ThCJ3Ci51n4vAKWM5MeF
 
 ---
-* 소스 코드 
-* https://github.com/[jupark33/firstllm](https://github.com/jupark33/firstllm)
+* [소스코드](https://github.com/jupark33/firstllm)
 * CPU i5-8400, MEM 16GB
 ```python
 faiss VERSION : 1.13.2
