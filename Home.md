@@ -68,3 +68,6 @@ Welcome to the Spring wiki!
 [react 프로젝트생성](https://github.com/jupark33/Spring/wiki/react-%EC%8B%A0%EA%B7%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%83%9D%EC%84%B1)  
 [react 로그인_회원가입](https://github.com/jupark33/Spring/wiki/react-%EB%A1%9C%EA%B7%B8%EC%9D%B8,-%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85-%ED%8E%98%EC%9D%B4%EC%A7%80)  
 [react backend springboot](https://github.com/jupark33/Spring/wiki/react-BackEnd-springboot)  
+
+* AI  
+[RAG 파이프라인 실습](https://github.com/jupark33/Spring/wiki/RAG-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8,-%EC%86%8C%EC%84%A4%EC%B1%85-%EA%B2%80%EC%83%89)
