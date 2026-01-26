@@ -62,7 +62,8 @@ Welcome to the Spring wiki!
 [Vuejs](https://github.com/jupark33/Spring/wiki/Vuejs-%EC%83%9D%EC%84%B1-%EB%B0%8F-%EC%8B%A4%ED%96%89)  
   
 * Slack Bot  
-[Slack Bot](https://github.com/jupark33/Spring/wiki/Slack-Bot)
+[Slack Bot](https://github.com/jupark33/Spring/wiki/Slack-Bot)  
+[WebSocket Slack Bot](https://github.com/jupark33/Spring/wiki/WebSocket-Slack-App)
 
 * react  
 [react 프로젝트생성](https://github.com/jupark33/Spring/wiki/react-%EC%8B%A0%EA%B7%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%83%9D%EC%84%B1)  
